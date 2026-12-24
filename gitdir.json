@@ -1,19 +1,19 @@
 {
-    "version": "1.2.0",
+    "version": "1.2.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Ameen-Sha-Cheerangan/GitDir/releases/download/v1.2.0/gitdir_Windows_x86_64.zip",
+            "url": "https://github.com/Ameen-Sha-Cheerangan/GitDir/releases/download/v1.2.1/gitdir_Windows_x86_64.zip",
             "bin": [
                 "gitdir.exe"
             ],
-            "hash": "25ff05ca144ab1af6c296dc0526ef59216945316cfa72e22c337a1a3492b83a7"
+            "hash": "80c0f07c0c4925ff01fb0a9971dd6a67c585c014a2279892f9f9536709482ea4"
         },
         "arm64": {
-            "url": "https://github.com/Ameen-Sha-Cheerangan/GitDir/releases/download/v1.2.0/gitdir_Windows_arm64.zip",
+            "url": "https://github.com/Ameen-Sha-Cheerangan/GitDir/releases/download/v1.2.1/gitdir_Windows_arm64.zip",
             "bin": [
                 "gitdir.exe"
             ],
-            "hash": "b2268fe8b091bdee8c50b608316936ba12aa942da71524fced68a535d9d720ec"
+            "hash": "4c0243016e764f7d9d681677073986b56b2042d066493c22463464837c03f999"
         }
     },
     "homepage": "https://github.com/Ameen-Sha-Cheerangan/GitDir",
