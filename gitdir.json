@@ -1,22 +1,25 @@
 {
-    "version": "1.1.6",
+    "version": "1.2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Ameen-Sha-Cheerangan/GitDir/releases/download/v1.1.6/gitdir_Windows_x86_64.zip",
+            "url": "https://github.com/Ameen-Sha-Cheerangan/GitDir/releases/download/v1.2.0/gitdir_Windows_x86_64.zip",
             "bin": [
                 "gitdir.exe"
             ],
-            "hash": "dd82f5a6be1926f386850275649d7481475d3cb25c5283e56d979ec0bfc8eff2"
+            "hash": "25ff05ca144ab1af6c296dc0526ef59216945316cfa72e22c337a1a3492b83a7"
         },
         "arm64": {
-            "url": "https://github.com/Ameen-Sha-Cheerangan/GitDir/releases/download/v1.1.6/gitdir_Windows_arm64.zip",
+            "url": "https://github.com/Ameen-Sha-Cheerangan/GitDir/releases/download/v1.2.0/gitdir_Windows_arm64.zip",
             "bin": [
                 "gitdir.exe"
             ],
-            "hash": "d8289654d6debc6f8661ceacff6a92c644461cef94595078b20e60ef53c8afbe"
+            "hash": "b2268fe8b091bdee8c50b608316936ba12aa942da71524fced68a535d9d720ec"
         }
     },
     "homepage": "https://github.com/Ameen-Sha-Cheerangan/GitDir",
     "license": "MIT",
-    "description": "Download specific directories from GitHub repositories at lightning speed."
+    "description": "Download specific directories from GitHub repositories at lightning speed.",
+    "depends": [
+        "git"
+    ]
 }
